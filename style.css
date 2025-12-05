@@ -1,0 +1,51 @@
+*{
+    font-size: 16px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    justify-content: center;
+}
+.tache{
+    width: 80%;
+    margin: 100px 10%;
+    border: solid 1px rgba(25, 189, 255, 0.5);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+    min-height: 500px;
+    height: auto;
+    text-align: center;
+    border-radius: 10px;
+}
+.tache .zone{
+    width: 40%;
+    border: none;
+    border-bottom: solid black 2px;
+    margin: 10px;
+    margin-top: 50px;
+    padding: 5px;
+    font-size: 20px;
+}
+.tache .but{
+    width: auto;
+    border: solid 1px blue;
+    border-radius: 5px;
+    background: blue;
+    color: white;
+    padding: 5px;
+    margin: 10px;
+}
+.tache .but:hover{
+    background: white;
+    color: blue;
+}
+.tache ol{
+    text-align: left;
+}
+.tache ol li{
+    margin: 5px;
+}
+.tache ol li a:first-child{
+    color: blue;
+}
+.tache ol li a{
+    margin: 5px;
+    color: red;
+}
